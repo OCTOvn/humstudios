@@ -50,7 +50,7 @@ nav{display:flex;gap:22px}nav a{text-decoration:none;padding:10px 0}nav a:hover{
 </style>
 <header>
  <a class="logo" href="#top"><img src="img/logo.svg" alt="HUM Studios" width="56" height="60"></a>
- <nav><a href="#club">Club room</a><a href="#studio">Studio</a><a href="#record" data-vi="Thu âm">Recording</a><a href="#learn" data-vi="Khóa học">Lessons</a><a href="#card" data-vi="Thẻ">Membership</a><a href="#rooftop">Rooftop</a><a href="#caphe">Caphe</a><a href="#visit" data-vi="Ghé thăm">Visit</a></nav>
+ <nav><a href="#club">Club room</a><a href="#studio">Studio</a><a href="#record" data-vi="Thu âm">Recording</a><a href="#learn" data-vi="Khóa học">Lessons</a><a href="#reviews" data-vi="Đánh giá">Reviews</a><a href="#card" data-vi="Thẻ">Membership</a><a href="#rooftop">Rooftop</a><a href="#caphe">Caphe</a><a href="#visit" data-vi="Ghé thăm">Visit</a></nav>
  <div class="lang" role="group" aria-label="Language"><button id="l-en" aria-pressed="true">EN</button><button id="l-vi" aria-pressed="false">VI</button></div>
 </header>
 <main id="top">
@@ -154,6 +154,26 @@ nav{display:flex;gap:22px}nav a{text-decoration:none;padding:10px 0}nav a:hover{
 <section class="band" id="learn"><div class="in">
  <h2 data-vi="Khóa học, mix và master">Lessons, mixing and mastering</h2>
  <div class="ls" id="ls"></div>
+</div></section>
+
+<style>
+#reviews .rt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:14px;color:var(--mut)}#reviews .rt b{font:700 40px/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--gold)}
+#reviews ul{display:grid;grid-template-columns:repeat(6,1fr);gap:34px 40px;margin:34px 0 30px}#reviews li{grid-column:span 2;border-top:1px solid #ffffff33;padding-top:18px}#reviews .big{grid-column:span 3;border-top:4px solid var(--gold)}
+#reviews blockquote{margin:0 0 14px;font-size:18px;line-height:1.45}#reviews .big blockquote{font:700 34px/1.1 "Barlow Condensed","Arial Narrow",sans-serif;text-wrap:balance}
+#reviews li b,#reviews li span{display:block}#reviews li span{color:var(--mut);font-size:14px}
+@media(max-width:820px){#reviews ul{gap:28px}#reviews li,#reviews .big{grid-column:1/-1}}
+</style>
+<section class="band" id="reviews"><div class="in">
+ <h2 data-vi="Mọi người nói gì về HUM">What people say</h2>
+ <p class="rt"><b>4.8 / 5</b><span data-vi="25 đánh giá trên Google, tháng 12 năm 2026">25 reviews on Google, December 2026</span></p>
+ <ul>
+  <li class="big"><blockquote lang="en">“I had a great time learning to DJ here with Marco.”</blockquote><b>Minh Nhat Nguyen</b><span data-vi="Học DJ tại HUM">Learned to DJ at HUM</span></li>
+  <li class="big"><blockquote lang="en">“…enjoying every minute of it. Marco is a great teacher…”</blockquote><b>Vicente Cea Herrera</b><span data-vi="Khóa cơ bản hai tuần">Two-week beginner’s course</span></li>
+  <li><blockquote lang="en">“I 100% recommend if you're a DJ or producer in Hanoi.”</blockquote><b>Ben Fahy</b><span data-vi="Phòng club, ba lần ghé">Club room, three visits</span></li>
+  <li><blockquote lang="en">“Marco and Khánh always make us feel at home.”</blockquote><b>M.O</b><span data-vi="Cà phê và âm nhạc tại HUM">Coffee and music at HUM</span></li>
+  <li><blockquote lang="en">“Marco and the team are super friendly and supportive.”</blockquote><b>Diệu Linh Trương</b><span data-vi="HUM Caphe">HUM Caphe</span></li>
+ </ul>
+ <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=HUM+STUDIOS+116+Vu+Mien+Hanoi" target="_blank" rel="noopener" data-vi="Đọc tất cả đánh giá trên Google">Read all reviews on Google</a>
 </div></section>
 
 <section class="band" id="card"><div class="in">
